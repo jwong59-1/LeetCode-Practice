@@ -185,6 +185,7 @@ I will be solving problems where the approaches have been covered in class.
 | [1798-max-number-of-k-sum-pairs](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1798-max-number-of-k-sum-pairs) |
 | [2413-smallest-number-in-infinite-set](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2413-smallest-number-in-infinite-set) |
 | [2428-equal-row-and-column-pairs](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2428-equal-row-and-column-pairs) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -202,6 +203,7 @@ I will be solving problems where the approaches have been covered in class.
 | [1777-determine-if-two-strings-are-close](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1777-determine-if-two-strings-are-close) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1798-max-number-of-k-sum-pairs) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2392-successful-pairs-of-spells-and-potions) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -226,6 +228,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0383-ransom-note](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0383-ransom-note) |
 | [0948-sort-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0948-sort-an-array) |
 | [1777-determine-if-two-strings-are-close](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1777-determine-if-two-strings-are-close) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Union-Find
 |  |
 | ------- |
@@ -243,6 +246,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0605-can-place-flowers](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0649-dota2-senate) |
 | [1683-maximum-number-of-coins-you-can-get](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1683-maximum-number-of-coins-you-can-get) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Game Theory
 |  |
 | ------- |
@@ -264,6 +268,7 @@ I will be solving problems where the approaches have been covered in class.
 | [1777-determine-if-two-strings-are-close](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1777-determine-if-two-strings-are-close) |
 | [1894-merge-strings-alternately](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1894-merge-strings-alternately) |
 | [2470-removing-stars-from-a-string](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2470-removing-stars-from-a-string) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
