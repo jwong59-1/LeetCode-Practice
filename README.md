@@ -40,6 +40,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0001-two-sum) |
 | [0075-sort-colors](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0075-sort-colors) |
 | [0215-kth-largest-element-in-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0283-move-zeroes) |
@@ -170,6 +171,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0496-next-greater-element-i](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0496-next-greater-element-i) |
 | [1039-find-the-town-judge](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1039-find-the-town-judge) |
