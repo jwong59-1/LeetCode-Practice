@@ -176,6 +176,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0003-longest-substring-without-repeating-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0496-next-greater-element-i) |
 | [1039-find-the-town-judge](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1039-find-the-town-judge) |
 | [1319-unique-number-of-occurrences](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1319-unique-number-of-occurrences) |
@@ -221,6 +222,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Counting Sort
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0383-ransom-note) |
 | [0948-sort-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0948-sort-an-array) |
 | [1777-determine-if-two-strings-are-close](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1777-determine-if-two-strings-are-close) |
 ## Union-Find
@@ -251,6 +253,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0005-longest-palindromic-substring](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0383-ransom-note) |
 | [0394-decode-string](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0443-string-compression) |
 | [0649-dota2-senate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0649-dota2-senate) |
