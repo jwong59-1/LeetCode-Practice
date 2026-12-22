@@ -174,6 +174,7 @@ I will be solving problems where the approaches have been covered in class.
 | ------- |
 | [0001-two-sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0205-isomorphic-strings](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0383-ransom-note) |
@@ -251,6 +252,7 @@ I will be solving problems where the approaches have been covered in class.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
+| [0205-isomorphic-strings](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0383-ransom-note) |
