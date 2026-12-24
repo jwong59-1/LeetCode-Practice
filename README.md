@@ -43,6 +43,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0001-two-sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0075-sort-colors) |
+| [0128-longest-consecutive-sequence](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0215-kth-largest-element-in-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0238-product-of-array-except-self) |
@@ -178,6 +179,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0001-two-sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0205-isomorphic-strings](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
@@ -243,6 +245,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0128-longest-consecutive-sequence) |
 | [0547-number-of-provinces](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0547-number-of-provinces) |
 | [2793-count-the-number-of-complete-components](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2793-count-the-number-of-complete-components) |
 ## Math
