@@ -247,6 +247,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 | [1146-greatest-common-divisor-of-strings](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1146-greatest-common-divisor-of-strings) |
 | [1236-n-th-tribonacci-number](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1236-n-th-tribonacci-number) |
 | [1683-maximum-number-of-coins-you-can-get](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1683-maximum-number-of-coins-you-can-get) |
@@ -333,4 +334,8 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
