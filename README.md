@@ -26,6 +26,7 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0075-sort-colors](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0075-sort-colors) |
@@ -42,6 +43,7 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0015-3sum) |
 | [0036-valid-sudoku](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0049-group-anagrams) |
@@ -263,6 +265,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0649-dota2-senate) |
 | [1683-maximum-number-of-coins-you-can-get](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1683-maximum-number-of-coins-you-can-get) |
