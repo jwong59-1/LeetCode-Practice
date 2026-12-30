@@ -71,6 +71,7 @@ I will be solving problems where the approaches have been covered in class.
 | [1798-max-number-of-k-sum-pairs](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1798-max-number-of-k-sum-pairs) |
 | [1833-find-the-highest-altitude](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1833-find-the-highest-altitude) |
 | [2038-nearest-exit-from-entrance-in-maze](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2038-nearest-exit-from-entrance-in-maze) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2392-successful-pairs-of-spells-and-potions](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2392-successful-pairs-of-spells-and-potions) |
 | [2428-equal-row-and-column-pairs](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2428-equal-row-and-column-pairs) |
 | [3952-trionic-array-i](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3952-trionic-array-i) |
@@ -197,6 +198,7 @@ I will be solving problems where the approaches have been covered in class.
 | [1319-unique-number-of-occurrences](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1319-unique-number-of-occurrences) |
 | [1777-determine-if-two-strings-are-close](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1777-determine-if-two-strings-are-close) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1798-max-number-of-k-sum-pairs) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2413-smallest-number-in-infinite-set](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2413-smallest-number-in-infinite-set) |
 | [2428-equal-row-and-column-pairs](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2428-equal-row-and-column-pairs) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -249,6 +251,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0383-ransom-note](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0383-ransom-note) |
 | [0948-sort-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0948-sort-an-array) |
 | [1777-determine-if-two-strings-are-close](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1777-determine-if-two-strings-are-close) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Union-Find
 |  |
@@ -292,6 +295,7 @@ I will be solving problems where the approaches have been covered in class.
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1777-determine-if-two-strings-are-close](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1777-determine-if-two-strings-are-close) |
 | [1894-merge-strings-alternately](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1894-merge-strings-alternately) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2470-removing-stars-from-a-string](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2470-removing-stars-from-a-string) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
