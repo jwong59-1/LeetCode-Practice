@@ -82,6 +82,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0232-implement-queue-using-stacks) |
@@ -292,6 +293,7 @@ I will be solving problems where the approaches have been covered in class.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
@@ -377,4 +379,8 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0917-boats-to-save-people](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0917-boats-to-save-people) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
