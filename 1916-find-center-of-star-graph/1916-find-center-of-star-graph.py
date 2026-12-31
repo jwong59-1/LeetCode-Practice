@@ -1,14 +1,12 @@
 class Solution:
     def findCenter(self, edges: list[list[int]]) -> int:
-        #LETS DO IT THE STUPID WAY
-        seen = {}
-        n = len(edges)
+        #LETS DO IT THE SMARTER WAY
 
-        for inc, ext in edges:
-            seen[inc] = seen.get(inc,0) + 1
-            seen[ext] = seen.get(ext,0) + 1
-        
-        for key, val in seen.items():
-            if val == n:
-                return key
-        return -1
+        one = edges[0]
+        two = edges[1]
+
+        if one[0] == two[0] or one[0] == two[1]:
+            return one[0]
+        else:
+            return one[1] 
+
