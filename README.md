@@ -35,6 +35,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0443-string-compression](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0567-permutation-in-string) |
 | [0908-middle-of-the-linked-list](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0908-middle-of-the-linked-list) |
+| [0917-boats-to-save-people](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0917-boats-to-save-people) |
 | [1798-max-number-of-k-sum-pairs](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1798-max-number-of-k-sum-pairs) |
 | [1894-merge-strings-alternately](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1894-merge-strings-alternately) |
 | [2216-delete-the-middle-node-of-a-linked-list](https://github.com/jwong59-1/LeetCode-Practice/tree/master/2216-delete-the-middle-node-of-a-linked-list) |
@@ -63,6 +64,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0724-find-pivot-index](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0739-daily-temperatures) |
+| [0917-boats-to-save-people](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0917-boats-to-save-people) |
 | [0948-sort-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0948-sort-an-array) |
 | [1039-find-the-town-judge](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1039-find-the-town-judge) |
 | [1046-max-consecutive-ones-iii](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1046-max-consecutive-ones-iii) |
@@ -223,6 +225,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0217-contains-duplicate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0347-top-k-frequent-elements) |
+| [0917-boats-to-save-people](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0917-boats-to-save-people) |
 | [0948-sort-an-array](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0948-sort-an-array) |
 | [1683-maximum-number-of-coins-you-can-get](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1683-maximum-number-of-coins-you-can-get) |
 | [1777-determine-if-two-strings-are-close](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1777-determine-if-two-strings-are-close) |
@@ -277,6 +280,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0011-container-with-most-water](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0649-dota2-senate) |
+| [0917-boats-to-save-people](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0917-boats-to-save-people) |
 | [1683-maximum-number-of-coins-you-can-get](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1683-maximum-number-of-coins-you-can-get) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Game Theory
@@ -369,4 +373,8 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0319-bulb-switcher) |
+## Timsort
+|  |
+| ------- |
+| [0917-boats-to-save-people](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0917-boats-to-save-people) |
 <!---LeetCode Topics End-->
