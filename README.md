@@ -85,6 +85,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0020-valid-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0225-implement-stack-using-queues) |
+| [0227-basic-calculator-ii](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0496-next-greater-element-i) |
@@ -273,6 +274,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Math
 |  |
 | ------- |
+| [0227-basic-calculator-ii](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0227-basic-calculator-ii) |
 | [0319-bulb-switcher](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0319-bulb-switcher) |
 | [1146-greatest-common-divisor-of-strings](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1146-greatest-common-divisor-of-strings) |
 | [1236-n-th-tribonacci-number](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1236-n-th-tribonacci-number) |
@@ -299,6 +301,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0022-generate-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0205-isomorphic-strings) |
+| [0227-basic-calculator-ii](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0383-ransom-note) |
