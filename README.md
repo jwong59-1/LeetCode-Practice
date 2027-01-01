@@ -169,6 +169,7 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0278-first-bad-version) |
 | [0783-search-in-a-binary-search-tree](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0783-search-in-a-binary-search-tree) |
 | [1046-max-consecutive-ones-iii](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1046-max-consecutive-ones-iii) |
 | [1114-binary-search-tree-to-greater-sum-tree](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1114-binary-search-tree-to-greater-sum-tree) |
@@ -383,4 +384,8 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
