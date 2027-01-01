@@ -1,19 +1,17 @@
 class Solution:
     def generateParenthesis(self, n: int) -> List[str]:
         maxlen = 2*n
+        stack = [("",0,0)]
         ans = []
 
-        def gen_paren(string,num_in,num_out):
-            if len(string) == maxlen:
-                ans.append(string)
-                return
-            if num_in < n:
-                gen_paren(string + "(",num_in+1,num_out)
-            if num_out < num_in:
-                gen_paren(string + ")",num_in,num_out+1)
-        
-
-        gen_paren("(",1,0)
+        while stack:
+            st, opn, clo = stack.pop()
+            if len(st) == maxlen:
+                ans.append(st)
+            if opn < n:
+                stack.append((st + "(",opn+1,clo))
+            if clo < opn:
+                stack.append((st + ")",opn,clo+1))
         return ans
 
         
