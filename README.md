@@ -177,6 +177,7 @@ I will be solving problems where the approaches have been covered in class.
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0813-all-paths-from-source-to-target](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0813-all-paths-from-source-to-target) |
 ## Graph Theory
 |  |
@@ -295,6 +296,7 @@ I will be solving problems where the approaches have been covered in class.
 | [0003-longest-substring-without-repeating-characters](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0049-group-anagrams) |
 | [0205-isomorphic-strings](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0242-valid-anagram) |
@@ -341,6 +343,7 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0005-longest-palindromic-substring) |
+| [0022-generate-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1236-n-th-tribonacci-number](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1236-n-th-tribonacci-number) |
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/jwong59-1/LeetCode-Practice/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
@@ -384,6 +387,7 @@ I will be solving problems where the approaches have been covered in class.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/jwong59-1/LeetCode-Practice/tree/master/0022-generate-parentheses) |
 ## Interactive
 |  |
 | ------- |
